@@ -1,0 +1,1 @@
+/home/ubuntu/micro_ROS/build/micro_ros_msgs/rosidl_generator_py/micro_ros_msgs/msg/_node_s.c

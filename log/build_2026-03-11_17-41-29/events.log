@@ -1,0 +1,1199 @@
+[0.000000] (-) TimerEvent: {}
+[0.000192] (micro_ros_msgs) JobQueued: {'identifier': 'micro_ros_msgs', 'dependencies': OrderedDict()}
+[0.000213] (micro_ros_agent) JobQueued: {'identifier': 'micro_ros_agent', 'dependencies': OrderedDict([('micro_ros_msgs', '/home/ubuntu/micro_ROS/install/micro_ros_msgs')])}
+[0.000476] (micro_ros_msgs) JobStarted: {'identifier': 'micro_ros_msgs'}
+[0.006003] (micro_ros_msgs) JobProgress: {'identifier': 'micro_ros_msgs', 'progress': 'cmake'}
+[0.006271] (micro_ros_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/micro_ROS/src/micro_ros_msgs', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/micro_ROS/install/micro_ros_msgs'], 'cwd': '/home/ubuntu/micro_ROS/build/micro_ros_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ubuntu'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/campus_bot/install/campus_bot_sim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1567'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install:/home/ubuntu/quadruped_robot/install:/home/ubuntu/campus_bot/install:/home/ubuntu/basic_arm_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jammy:@/tmp/.ICE-unix/1528,unix/jammy:/tmp/.ICE-unix/1528'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3db96f3c_c8d6_4bd6_8737_f5c55bab65f4'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SOYJM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.180'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/micro_ROS/build/micro_ros_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/quadruped_ws/build/ros_file_description:/home/ubuntu/quadruped_ws/install/ros_file_description/lib/python3.10/site-packages:/home/ubuntu/quadruped_ws/install/quadruped_gait/lib/python3.10/site-packages:/home/ubuntu/quadruped_robot/install/quadruped_controller/lib/python3.10/site-packages:/home/ubuntu/campus_bot/install/campus_bot_sim/local/lib/python3.10/dist-packages:/home/ubuntu/basic_arm_ws/install/robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble')]), 'shell': False}
+[0.058999] (micro_ros_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099875] (-) TimerEvent: {}
+[0.102525] (micro_ros_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.110755] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.160463] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.165491] (micro_ros_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.166172] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.166702] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.169210] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199964] (-) TimerEvent: {}
+[0.222738] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.227828] (micro_ros_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.227994] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.228293] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.230152] (micro_ros_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300054] (-) TimerEvent: {}
+[0.341601] (micro_ros_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.387503] (micro_ros_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.400138] (-) TimerEvent: {}
+[0.408964] (micro_ros_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.411853] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.416793] (micro_ros_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.446199] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.473544] (micro_ros_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.500244] (-) TimerEvent: {}
+[0.600515] (-) TimerEvent: {}
+[0.690943] (micro_ros_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.700596] (-) TimerEvent: {}
+[0.800828] (-) TimerEvent: {}
+[0.832953] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.900920] (-) TimerEvent: {}
+[1.001246] (-) TimerEvent: {}
+[1.010698] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.029263] (micro_ros_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.031732] (micro_ros_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.053375] (micro_ros_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.053553] (micro_ros_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.053604] (micro_ros_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.053650] (micro_ros_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.069525] (micro_ros_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.097020] (micro_ros_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.101352] (-) TimerEvent: {}
+[1.102684] (micro_ros_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.106163] (micro_ros_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.112910] (micro_ros_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.130916] (micro_ros_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[1.137590] (micro_ros_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/micro_ROS/build/micro_ros_msgs\n'}
+[1.142317] (micro_ros_msgs) CommandEnded: {'returncode': 0}
+[1.142742] (micro_ros_msgs) JobProgress: {'identifier': 'micro_ros_msgs', 'progress': 'build'}
+[1.143196] (micro_ros_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/micro_ROS/build/micro_ros_msgs', '--', '-j4', '-l4'], 'cwd': '/home/ubuntu/micro_ROS/build/micro_ros_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ubuntu'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/campus_bot/install/campus_bot_sim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1567'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install:/home/ubuntu/quadruped_robot/install:/home/ubuntu/campus_bot/install:/home/ubuntu/basic_arm_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jammy:@/tmp/.ICE-unix/1528,unix/jammy:/tmp/.ICE-unix/1528'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3db96f3c_c8d6_4bd6_8737_f5c55bab65f4'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SOYJM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.180'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/micro_ROS/build/micro_ros_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/quadruped_ws/build/ros_file_description:/home/ubuntu/quadruped_ws/install/ros_file_description/lib/python3.10/site-packages:/home/ubuntu/quadruped_ws/install/quadruped_gait/lib/python3.10/site-packages:/home/ubuntu/quadruped_robot/install/quadruped_controller/lib/python3.10/site-packages:/home/ubuntu/campus_bot/install/campus_bot_sim/local/lib/python3.10/dist-packages:/home/ubuntu/basic_arm_ws/install/robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble')]), 'shell': False}
+[1.172241] (micro_ros_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.182613] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.183755] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_symlink_micro_ros_msgs\n'}
+[1.201458] (-) TimerEvent: {}
+[1.301720] (-) TimerEvent: {}
+[1.366258] (micro_ros_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.366827] (micro_ros_msgs) StdoutLine: {'line': b'creating micro_ros_msgs.egg-info\n'}
+[1.367031] (micro_ros_msgs) StdoutLine: {'line': b'writing micro_ros_msgs.egg-info/PKG-INFO\n'}
+[1.367193] (micro_ros_msgs) StdoutLine: {'line': b'writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt\n'}
+[1.367324] (micro_ros_msgs) StdoutLine: {'line': b'writing top-level names to micro_ros_msgs.egg-info/top_level.txt\n'}
+[1.367523] (micro_ros_msgs) StdoutLine: {'line': b"writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'\n"}
+[1.370651] (micro_ros_msgs) StdoutLine: {'line': b"reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'\n"}
+[1.371104] (micro_ros_msgs) StdoutLine: {'line': b"writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'\n"}
+[1.391770] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_micro_ros_msgs_egg\n'}
+[1.401808] (-) TimerEvent: {}
+[1.502034] (-) TimerEvent: {}
+[1.583580] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] Built target micro_ros_msgs__cpp\n'}
+[1.592298] (micro_ros_msgs) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.600048] (micro_ros_msgs) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.601081] (micro_ros_msgs) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.603280] (-) TimerEvent: {}
+[1.622359] (micro_ros_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__functions.c.o\x1b[0m\n'}
+[1.674229] (micro_ros_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__functions.c.o\x1b[0m\n'}
+[1.703379] (-) TimerEvent: {}
+[1.725633] (micro_ros_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__functions.c.o\x1b[0m\n'}
+[1.776490] (micro_ros_msgs) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[1.803487] (-) TimerEvent: {}
+[1.815306] (micro_ros_msgs) StdoutLine: {'line': b'[ 19%] Built target micro_ros_msgs__rosidl_generator_c\n'}
+[1.824199] (micro_ros_msgs) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.905719] (-) TimerEvent: {}
+[1.986535] (micro_ros_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/graph__type_support.cpp.o\x1b[0m\n'}
+[2.005832] (-) TimerEvent: {}
+[2.052912] (micro_ros_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/graph__type_support.cpp.o\x1b[0m\n'}
+[2.069659] (micro_ros_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/graph__type_support.cpp.o\x1b[0m\n'}
+[2.105933] (-) TimerEvent: {}
+[2.206247] (-) TimerEvent: {}
+[2.276779] (micro_ros_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/node__type_support.cpp.o\x1b[0m\n'}
+[2.298333] (micro_ros_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/graph__type_support_c.cpp.o\x1b[0m\n'}
+[2.306358] (-) TimerEvent: {}
+[2.406707] (-) TimerEvent: {}
+[2.507049] (-) TimerEvent: {}
+[2.568323] (micro_ros_msgs) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/entity__type_support.cpp.o\x1b[0m\n'}
+[2.573405] (micro_ros_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/node__type_support.cpp.o\x1b[0m\n'}
+[2.607158] (-) TimerEvent: {}
+[2.617013] (micro_ros_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/node__type_support.cpp.o\x1b[0m\n'}
+[2.661131] (micro_ros_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/node__type_support_c.cpp.o\x1b[0m\n'}
+[2.707274] (-) TimerEvent: {}
+[2.808912] (-) TimerEvent: {}
+[2.863986] (micro_ros_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.909028] (-) TimerEvent: {}
+[2.911418] (micro_ros_msgs) StdoutLine: {'line': b'[ 42%] Built target micro_ros_msgs__rosidl_typesupport_cpp\n'}
+[2.922805] (micro_ros_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/entity__type_support_c.cpp.o\x1b[0m\n'}
+[3.009138] (-) TimerEvent: {}
+[3.029014] (micro_ros_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/entity__type_support.cpp.o\x1b[0m\n'}
+[3.068767] (micro_ros_msgs) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.109243] (-) TimerEvent: {}
+[3.121518] (micro_ros_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/entity__type_support.cpp.o\x1b[0m\n'}
+[3.209346] (-) TimerEvent: {}
+[3.298182] (micro_ros_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.309461] (-) TimerEvent: {}
+[3.394612] (micro_ros_msgs) StdoutLine: {'line': b'[ 53%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c\n'}
+[3.405364] (micro_ros_msgs) StdoutLine: {'line': b'[ 55%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.411735] (-) TimerEvent: {}
+[3.503902] (micro_ros_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[3.511844] (-) TimerEvent: {}
+[3.527026] (micro_ros_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/graph__type_support.c.o\x1b[0m\n'}
+[3.566300] (micro_ros_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[3.573755] (micro_ros_msgs) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/node__type_support.c.o\x1b[0m\n'}
+[3.601650] (micro_ros_msgs) StdoutLine: {'line': b'[ 63%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[3.611186] (micro_ros_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/entity__type_support.c.o\x1b[0m\n'}
+[3.611924] (-) TimerEvent: {}
+[3.647111] (micro_ros_msgs) StdoutLine: {'line': b'[ 65%] Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp\n'}
+[3.650157] (micro_ros_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking C shared library libmicro_ros_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.671029] (micro_ros_msgs) StdoutLine: {'line': b'[ 68%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c\n'}
+[3.712024] (-) TimerEvent: {}
+[3.717606] (micro_ros_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/entity__type_support.cpp.o\x1b[0m\n'}
+[3.718919] (micro_ros_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/graph__type_support.cpp.o\x1b[0m\n'}
+[3.719085] (micro_ros_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/node__type_support.cpp.o\x1b[0m\n'}
+[3.745216] (micro_ros_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.773251] (micro_ros_msgs) StdoutLine: {'line': b'[ 76%] Built target micro_ros_msgs__rosidl_typesupport_c\n'}
+[3.788101] (micro_ros_msgs) StdoutLine: {'line': b'[ 76%] Built target micro_ros_msgs\n'}
+[3.802613] (micro_ros_msgs) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.812128] (-) TimerEvent: {}
+[3.912361] (-) TimerEvent: {}
+[4.012719] (-) TimerEvent: {}
+[4.113013] (-) TimerEvent: {}
+[4.187573] (micro_ros_msgs) StdoutLine: {'line': b'[ 78%] Built target micro_ros_msgs__py\n'}
+[4.201564] (micro_ros_msgs) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_node_s.c.o\x1b[0m\n'}
+[4.203039] (micro_ros_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_graph_s.c.o\x1b[0m\n'}
+[4.203206] (micro_ros_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_entity_s.c.o\x1b[0m\n'}
+[4.213124] (-) TimerEvent: {}
+[4.313398] (-) TimerEvent: {}
+[4.319284] (micro_ros_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[4.346755] (micro_ros_msgs) StdoutLine: {'line': b'[ 87%] Built target micro_ros_msgs__rosidl_generator_py\n'}
+[4.362796] (micro_ros_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[4.363539] (micro_ros_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[4.363735] (micro_ros_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[4.413517] (-) TimerEvent: {}
+[4.428470] (micro_ros_msgs) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[4.452900] (micro_ros_msgs) StdoutLine: {'line': b'[ 95%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[4.464772] (micro_ros_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[4.466372] (micro_ros_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[4.488149] (micro_ros_msgs) StdoutLine: {'line': b'[100%] Built target micro_ros_msgs__rosidl_typesupport_c__pyext\n'}
+[4.489106] (micro_ros_msgs) StdoutLine: {'line': b'[100%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[4.497407] (micro_ros_msgs) CommandEnded: {'returncode': 0}
+[4.497895] (micro_ros_msgs) JobProgress: {'identifier': 'micro_ros_msgs', 'progress': 'install'}
+[4.503942] (micro_ros_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/micro_ROS/build/micro_ros_msgs'], 'cwd': '/home/ubuntu/micro_ROS/build/micro_ros_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ubuntu'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/campus_bot/install/campus_bot_sim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1567'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install:/home/ubuntu/quadruped_robot/install:/home/ubuntu/campus_bot/install:/home/ubuntu/basic_arm_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jammy:@/tmp/.ICE-unix/1528,unix/jammy:/tmp/.ICE-unix/1528'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3db96f3c_c8d6_4bd6_8737_f5c55bab65f4'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SOYJM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.180'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/micro_ROS/build/micro_ros_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/quadruped_ws/build/ros_file_description:/home/ubuntu/quadruped_ws/install/ros_file_description/lib/python3.10/site-packages:/home/ubuntu/quadruped_ws/install/quadruped_gait/lib/python3.10/site-packages:/home/ubuntu/quadruped_robot/install/quadruped_controller/lib/python3.10/site-packages:/home/ubuntu/campus_bot/install/campus_bot_sim/local/lib/python3.10/dist-packages:/home/ubuntu/basic_arm_ws/install/robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble')]), 'shell': False}
+[4.509720] (micro_ros_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.510114] (micro_ros_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[4.510293] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/ament_index/resource_index/rosidl_interfaces/micro_ros_msgs\n'}
+[4.513637] (-) TimerEvent: {}
+[4.517289] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.h\n'}
+[4.523186] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.h\n'}
+[4.529338] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.h\n'}
+[4.535081] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.h\n'}
+[4.541399] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.h\n'}
+[4.547816] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.h\n'}
+[4.553935] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.h\n'}
+[4.559947] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.h\n'}
+[4.565938] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.h\n'}
+[4.571851] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.h\n'}
+[4.577756] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.h\n'}
+[4.583684] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.h\n'}
+[4.589540] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[4.595557] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.sh\n'}
+[4.601518] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.dsv\n'}
+[4.607714] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_c.h\n'}
+[4.613792] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_c.h\n'}
+[4.613916] (-) TimerEvent: {}
+[4.619503] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_c.h\n'}
+[4.625685] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[4.631955] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_c.h\n'}
+[4.637908] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_c.h\n'}
+[4.644607] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_c.h\n'}
+[4.651002] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[4.657215] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__builder.hpp\n'}
+[4.663154] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.hpp\n'}
+[4.669080] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__traits.hpp\n'}
+[4.675073] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.hpp\n'}
+[4.681084] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__builder.hpp\n'}
+[4.687073] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.hpp\n'}
+[4.692994] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__traits.hpp\n'}
+[4.699000] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.hpp\n'}
+[4.704971] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__builder.hpp\n'}
+[4.710856] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.hpp\n'}
+[4.714086] (-) TimerEvent: {}
+[4.716919] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__traits.hpp\n'}
+[4.723056] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.hpp\n'}
+[4.729240] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.hpp\n'}
+[4.735198] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.hpp\n'}
+[4.741495] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.hpp\n'}
+[4.747659] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[4.754224] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.760299] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.766329] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.772229] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[4.778559] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.784493] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.790473] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.796500] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.sh\n'}
+[4.802382] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.dsv\n'}
+[4.808502] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/PKG-INFO\n'}
+[4.814195] (-) TimerEvent: {}
+[4.816828] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[4.822971] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[4.828942] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/top_level.txt\n'}
+[4.835228] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py\n'}
+[4.841136] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[4.847911] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[4.854070] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[4.860086] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so\n'}
+[4.866051] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.872079] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.878117] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.884035] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py\n'}
+[4.890077] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py\n'}
+[4.895982] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity_s.c\n'}
+[4.901995] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py\n'}
+[4.907893] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph_s.c\n'}
+[4.913955] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py\n'}
+[4.914251] (-) TimerEvent: {}
+[4.919897] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node_s.c\n'}
+[4.925807] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.925967] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.926136] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.926290] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.idl\n'}
+[4.932412] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.idl\n'}
+[4.938563] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.idl\n'}
+[4.944874] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.msg\n'}
+[4.951482] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.msg\n'}
+[4.957553] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.msg\n'}
+[4.963655] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/ament_index/resource_index/package_run_dependencies/micro_ros_msgs\n'}
+[4.969696] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/ament_index/resource_index/parent_prefix_path/micro_ros_msgs\n'}
+[4.975599] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.sh\n'}
+[4.981850] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.dsv\n'}
+[4.987970] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.sh\n'}
+[4.994184] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.dsv\n'}
+[5.000162] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.bash\n'}
+[5.006224] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.sh\n'}
+[5.012311] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.zsh\n'}
+[5.014353] (-) TimerEvent: {}
+[5.018305] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.dsv\n'}
+[5.024533] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv\n'}
+[5.030382] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/ament_index/resource_index/packages/micro_ros_msgs\n'}
+[5.036583] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[5.042850] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[5.049493] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[5.055436] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.061346] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[5.067394] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.073610] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[5.079619] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig.cmake\n'}
+[5.085709] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig-version.cmake\n'}
+[5.091797] (micro_ros_msgs) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/package.xml\n'}
+[5.097486] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so\n'}
+[5.097654] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so" to ""\n'}
+[5.097731] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[5.097891] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[5.097949] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so\n'}
+[5.098103] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[5.098160] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so\n'}
+[5.098298] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so" to ""\n'}
+[5.098386] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[5.098626] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[5.098730] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[5.098953] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[5.099006] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so\n'}
+[5.099141] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[5.114459] (-) TimerEvent: {}
+[5.127406] (micro_ros_msgs) StdoutLine: {'line': b"Listing '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs'...\n"}
+[5.127541] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py'...\n"}
+[5.127583] (micro_ros_msgs) StdoutLine: {'line': b"Listing '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg'...\n"}
+[5.127618] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py'...\n"}
+[5.127657] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py'...\n"}
+[5.127710] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py'...\n"}
+[5.127750] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py'...\n"}
+[5.131046] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so\n'}
+[5.131215] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so" to ""\n'}
+[5.131291] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport.cmake\n'}
+[5.131347] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[5.131411] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[5.131479] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[5.131553] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[5.131622] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[5.131702] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport.cmake\n'}
+[5.131771] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[5.131842] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cppExport.cmake\n'}
+[5.131916] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[5.131987] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[5.132064] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[5.132130] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[5.132201] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[5.132269] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[5.132339] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport.cmake\n'}
+[5.132406] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[5.134068] (micro_ros_msgs) CommandEnded: {'returncode': 0}
+[5.148206] (micro_ros_msgs) JobEnded: {'identifier': 'micro_ros_msgs', 'rc': 0}
+[5.148900] (micro_ros_agent) JobStarted: {'identifier': 'micro_ros_agent'}
+[5.154292] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'cmake'}
+[5.154545] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/micro_ROS/src/micro-ROS-Agent/micro_ros_agent', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/micro_ROS/install/micro_ros_agent'], 'cwd': '/home/ubuntu/micro_ROS/build/micro_ros_agent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ubuntu'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib:/home/ubuntu/campus_bot/install/campus_bot_sim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1567'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install:/home/ubuntu/quadruped_robot/install:/home/ubuntu/campus_bot/install:/home/ubuntu/basic_arm_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jammy:@/tmp/.ICE-unix/1528,unix/jammy:/tmp/.ICE-unix/1528'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3db96f3c_c8d6_4bd6_8737_f5c55bab65f4'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SOYJM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.180'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/micro_ROS/build/micro_ros_agent'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/quadruped_ws/build/ros_file_description:/home/ubuntu/quadruped_ws/install/ros_file_description/lib/python3.10/site-packages:/home/ubuntu/quadruped_ws/install/quadruped_gait/lib/python3.10/site-packages:/home/ubuntu/quadruped_robot/install/quadruped_controller/lib/python3.10/site-packages:/home/ubuntu/campus_bot/install/campus_bot_sim/local/lib/python3.10/dist-packages:/home/ubuntu/basic_arm_ws/install/robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble')]), 'shell': False}
+[5.197390] (micro_ros_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[5.201942] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[5.214547] (-) TimerEvent: {}
+[5.248543] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[5.253647] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[5.253812] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[5.254063] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.288775] (micro_ros_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[5.293344] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.314663] (-) TimerEvent: {}
+[5.347164] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.352585] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.352797] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.353193] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.376620] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.378563] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[5.378810] (micro_ros_agent) StderrLine: {'line': b'\x1b[33mCMake Warning:\n'}
+[5.378911] (micro_ros_agent) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[5.378970] (micro_ros_agent) StderrLine: {'line': b'\n'}
+[5.379048] (micro_ros_agent) StderrLine: {'line': b'    AMENT_CMAKE_SYMLINK_INSTALL\n'}
+[5.379104] (micro_ros_agent) StderrLine: {'line': b'\n'}
+[5.379161] (micro_ros_agent) StderrLine: {'line': b'\x1b[0m\n'}
+[5.379552] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/micro_ROS/build/micro_ros_agent\n'}
+[5.382297] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[5.382702] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'build'}
+[5.382852] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/micro_ROS/build/micro_ros_agent', '--', '-j4', '-l4'], 'cwd': '/home/ubuntu/micro_ROS/build/micro_ros_agent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ubuntu'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib:/home/ubuntu/campus_bot/install/campus_bot_sim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1567'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install:/home/ubuntu/quadruped_robot/install:/home/ubuntu/campus_bot/install:/home/ubuntu/basic_arm_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jammy:@/tmp/.ICE-unix/1528,unix/jammy:/tmp/.ICE-unix/1528'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3db96f3c_c8d6_4bd6_8737_f5c55bab65f4'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SOYJM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.180'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/micro_ROS/build/micro_ros_agent'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/quadruped_ws/build/ros_file_description:/home/ubuntu/quadruped_ws/install/ros_file_description/lib/python3.10/site-packages:/home/ubuntu/quadruped_ws/install/quadruped_gait/lib/python3.10/site-packages:/home/ubuntu/quadruped_robot/install/quadruped_controller/lib/python3.10/site-packages:/home/ubuntu/campus_bot/install/campus_bot_sim/local/lib/python3.10/dist-packages:/home/ubuntu/basic_arm_ws/install/robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble')]), 'shell': False}
+[5.414682] (micro_ros_agent) StdoutLine: {'line': b"[  6%] \x1b[34m\x1b[1mCreating directories for 'xrceagent'\x1b[0m\n"}
+[5.414823] (-) TimerEvent: {}
+[5.462909] (micro_ros_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mPerforming download step (git clone) for 'xrceagent'\x1b[0m\n"}
+[5.476415] (micro_ros_agent) StderrLine: {'line': b"Cloning into 'xrceagent'...\n"}
+[5.514952] (-) TimerEvent: {}
+[5.615301] (-) TimerEvent: {}
+[5.715763] (-) TimerEvent: {}
+[5.816365] (-) TimerEvent: {}
+[5.916886] (-) TimerEvent: {}
+[6.017440] (-) TimerEvent: {}
+[6.118034] (-) TimerEvent: {}
+[6.218484] (-) TimerEvent: {}
+[6.319022] (-) TimerEvent: {}
+[6.419577] (-) TimerEvent: {}
+[6.520122] (-) TimerEvent: {}
+[6.620571] (-) TimerEvent: {}
+[6.721018] (-) TimerEvent: {}
+[6.821420] (-) TimerEvent: {}
+[6.921740] (-) TimerEvent: {}
+[7.022114] (-) TimerEvent: {}
+[7.122499] (-) TimerEvent: {}
+[7.222942] (-) TimerEvent: {}
+[7.323428] (-) TimerEvent: {}
+[7.423771] (-) TimerEvent: {}
+[7.524202] (-) TimerEvent: {}
+[7.624622] (-) TimerEvent: {}
+[7.725076] (-) TimerEvent: {}
+[7.825506] (-) TimerEvent: {}
+[7.925884] (-) TimerEvent: {}
+[8.026312] (-) TimerEvent: {}
+[8.126680] (-) TimerEvent: {}
+[8.226974] (-) TimerEvent: {}
+[8.230086] (micro_ros_agent) StderrLine: {'line': b'HEAD is now at 57d0862 Release v2.4.2\n'}
+[8.268466] (micro_ros_agent) StdoutLine: {'line': b"[ 18%] \x1b[34m\x1b[1mPerforming update step for 'xrceagent'\x1b[0m\n"}
+[8.285502] (micro_ros_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo patch step for 'xrceagent'\x1b[0m\n"}
+[8.301824] (micro_ros_agent) StdoutLine: {'line': b"[ 31%] \x1b[34m\x1b[1mPerforming configure step for 'xrceagent'\x1b[0m\n"}
+[8.307611] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/ubuntu/micro_ROS/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake\n'}
+[8.327086] (-) TimerEvent: {}
+[8.342243] (micro_ros_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[8.346809] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[8.392782] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[8.397832] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[8.398055] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[8.398365] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[8.427199] (-) TimerEvent: {}
+[8.433319] (micro_ros_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[8.437987] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[8.491815] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[8.497045] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[8.497241] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[8.497615] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[8.501046] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[8.527313] (-) TimerEvent: {}
+[8.550654] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[8.550873] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[8.600630] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.601215] (micro_ros_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.608347] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.609664] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[8.610131] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/micro_ROS/build/micro_ros_agent/agent/src/xrceagent-build\n'}
+[8.623871] (micro_ros_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mPerforming build step for 'xrceagent'\x1b[0m\n"}
+[8.627419] (-) TimerEvent: {}
+[8.650931] (micro_ros_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mCreating directories for 'uagent'\x1b[0m\n"}
+[8.699187] (micro_ros_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo download step for 'uagent'\x1b[0m\n"}
+[8.716279] (micro_ros_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mNo update step for 'uagent'\x1b[0m\n"}
+[8.727534] (-) TimerEvent: {}
+[8.733064] (micro_ros_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mNo patch step for 'uagent'\x1b[0m\n"}
+[8.749616] (micro_ros_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mPerforming configure step for 'uagent'\x1b[0m\n"}
+[8.756240] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/ubuntu/micro_ROS/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake\n'}
+[8.759679] (micro_ros_agent) StdoutLine: {'line': b"-- Setting build type to 'Release' as none was specified.\n"}
+[8.777154] (micro_ros_agent) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):\n'}
+[8.777281] (micro_ros_agent) StderrLine: {'line': b'  The package name passed to `find_package_handle_standard_args` (tinyxml2)\n'}
+[8.777322] (micro_ros_agent) StderrLine: {'line': b'  does not match the name of the calling package (TinyXML2).  This can lead\n'}
+[8.777357] (micro_ros_agent) StderrLine: {'line': b'  to problems in calling code that expects `find_package` result variables\n'}
+[8.777390] (micro_ros_agent) StderrLine: {'line': b'  (e.g., `_FOUND`) to follow a certain pattern.\n'}
+[8.777423] (micro_ros_agent) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[8.777456] (micro_ros_agent) StderrLine: {'line': b'  cmake/modules/FindTinyXML2.cmake:40 (find_package_handle_standard_args)\n'}
+[8.777488] (micro_ros_agent) StderrLine: {'line': b'  /opt/ros/humble/share/fastrtps/cmake/fastrtps-config.cmake:51 (find_package)\n'}
+[8.777521] (micro_ros_agent) StderrLine: {'line': b'  CMakeLists.txt:153 (find_package)\n'}
+[8.777552] (micro_ros_agent) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[8.777585] (micro_ros_agent) StderrLine: {'line': b'\x1b[0m\n'}
+[8.777618] (micro_ros_agent) StdoutLine: {'line': b'-- Found tinyxml2: /usr/lib/x86_64-linux-gnu/libtinyxml2.so  \n'}
+[8.806833] (micro_ros_agent) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[8.812973] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.819162] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[8.819660] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/micro_ROS/build/micro_ros_agent/agent/src/xrceagent-build\n'}
+[8.827620] (-) TimerEvent: {}
+[8.832282] (micro_ros_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mPerforming build step for 'uagent'\x1b[0m\n"}
+[8.864024] (micro_ros_agent) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o\x1b[0m\n'}
+[8.864240] (micro_ros_agent) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o\x1b[0m\n'}
+[8.864349] (micro_ros_agent) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o\x1b[0m\n'}
+[8.864438] (micro_ros_agent) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o\x1b[0m\n'}
+[8.928224] (-) TimerEvent: {}
+[9.028528] (-) TimerEvent: {}
+[9.131933] (-) TimerEvent: {}
+[9.232355] (-) TimerEvent: {}
+[9.332750] (-) TimerEvent: {}
+[9.433085] (-) TimerEvent: {}
+[9.533521] (-) TimerEvent: {}
+[9.633963] (-) TimerEvent: {}
+[9.734422] (-) TimerEvent: {}
+[9.834850] (-) TimerEvent: {}
+[9.935277] (-) TimerEvent: {}
+[10.035715] (-) TimerEvent: {}
+[10.138964] (-) TimerEvent: {}
+[10.239404] (-) TimerEvent: {}
+[10.339818] (-) TimerEvent: {}
+[10.440249] (-) TimerEvent: {}
+[10.540724] (-) TimerEvent: {}
+[10.641152] (-) TimerEvent: {}
+[10.741585] (-) TimerEvent: {}
+[10.842031] (-) TimerEvent: {}
+[10.942467] (-) TimerEvent: {}
+[11.043911] (-) TimerEvent: {}
+[11.144350] (-) TimerEvent: {}
+[11.245929] (-) TimerEvent: {}
+[11.346343] (-) TimerEvent: {}
+[11.446753] (-) TimerEvent: {}
+[11.547191] (-) TimerEvent: {}
+[11.648744] (-) TimerEvent: {}
+[11.749073] (-) TimerEvent: {}
+[11.849411] (-) TimerEvent: {}
+[11.949751] (-) TimerEvent: {}
+[12.052742] (-) TimerEvent: {}
+[12.153088] (-) TimerEvent: {}
+[12.253418] (-) TimerEvent: {}
+[12.353740] (-) TimerEvent: {}
+[12.454075] (-) TimerEvent: {}
+[12.554400] (-) TimerEvent: {}
+[12.654742] (-) TimerEvent: {}
+[12.755080] (-) TimerEvent: {}
+[12.855417] (-) TimerEvent: {}
+[12.957752] (-) TimerEvent: {}
+[13.053809] (micro_ros_agent) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o\x1b[0m\n'}
+[13.057862] (-) TimerEvent: {}
+[13.158185] (-) TimerEvent: {}
+[13.258506] (-) TimerEvent: {}
+[13.358934] (-) TimerEvent: {}
+[13.459273] (-) TimerEvent: {}
+[13.560745] (-) TimerEvent: {}
+[13.661191] (-) TimerEvent: {}
+[13.761602] (-) TimerEvent: {}
+[13.862037] (-) TimerEvent: {}
+[13.964984] (-) TimerEvent: {}
+[14.065401] (-) TimerEvent: {}
+[14.165838] (-) TimerEvent: {}
+[14.266275] (-) TimerEvent: {}
+[14.366807] (-) TimerEvent: {}
+[14.367165] (micro_ros_agent) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o\x1b[0m\n'}
+[14.466920] (-) TimerEvent: {}
+[14.567237] (-) TimerEvent: {}
+[14.667649] (-) TimerEvent: {}
+[14.768576] (-) TimerEvent: {}
+[14.871748] (-) TimerEvent: {}
+[14.972201] (-) TimerEvent: {}
+[15.072563] (-) TimerEvent: {}
+[15.173053] (-) TimerEvent: {}
+[15.273491] (-) TimerEvent: {}
+[15.373850] (-) TimerEvent: {}
+[15.474295] (-) TimerEvent: {}
+[15.574753] (-) TimerEvent: {}
+[15.579821] (micro_ros_agent) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o\x1b[0m\n'}
+[15.676741] (-) TimerEvent: {}
+[15.777154] (-) TimerEvent: {}
+[15.877597] (-) TimerEvent: {}
+[15.978041] (-) TimerEvent: {}
+[16.078490] (-) TimerEvent: {}
+[16.179027] (-) TimerEvent: {}
+[16.280991] (-) TimerEvent: {}
+[16.381423] (-) TimerEvent: {}
+[16.481748] (-) TimerEvent: {}
+[16.582092] (-) TimerEvent: {}
+[16.682422] (-) TimerEvent: {}
+[16.739755] (micro_ros_agent) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o\x1b[0m\n'}
+[16.782538] (-) TimerEvent: {}
+[16.882892] (-) TimerEvent: {}
+[16.983251] (-) TimerEvent: {}
+[17.083606] (-) TimerEvent: {}
+[17.183973] (-) TimerEvent: {}
+[17.284308] (-) TimerEvent: {}
+[17.384628] (-) TimerEvent: {}
+[17.485046] (-) TimerEvent: {}
+[17.587747] (-) TimerEvent: {}
+[17.688168] (-) TimerEvent: {}
+[17.788513] (-) TimerEvent: {}
+[17.888861] (-) TimerEvent: {}
+[17.926536] (micro_ros_agent) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o\x1b[0m\n'}
+[17.988985] (-) TimerEvent: {}
+[18.003158] (micro_ros_agent) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o\x1b[0m\n'}
+[18.089101] (-) TimerEvent: {}
+[18.189871] (-) TimerEvent: {}
+[18.290236] (-) TimerEvent: {}
+[18.391759] (-) TimerEvent: {}
+[18.492455] (-) TimerEvent: {}
+[18.593888] (-) TimerEvent: {}
+[18.694237] (-) TimerEvent: {}
+[18.794855] (-) TimerEvent: {}
+[18.899784] (-) TimerEvent: {}
+[19.000949] (-) TimerEvent: {}
+[19.101521] (-) TimerEvent: {}
+[19.161036] (micro_ros_agent) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o\x1b[0m\n'}
+[19.201634] (-) TimerEvent: {}
+[19.302042] (-) TimerEvent: {}
+[19.402729] (-) TimerEvent: {}
+[19.503870] (-) TimerEvent: {}
+[19.604286] (-) TimerEvent: {}
+[19.705054] (-) TimerEvent: {}
+[19.807683] (-) TimerEvent: {}
+[19.907999] (-) TimerEvent: {}
+[20.008332] (-) TimerEvent: {}
+[20.108678] (-) TimerEvent: {}
+[20.209041] (-) TimerEvent: {}
+[20.309363] (-) TimerEvent: {}
+[20.409820] (-) TimerEvent: {}
+[20.504787] (micro_ros_agent) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o\x1b[0m\n'}
+[20.510814] (-) TimerEvent: {}
+[20.611225] (-) TimerEvent: {}
+[20.711649] (-) TimerEvent: {}
+[20.812060] (-) TimerEvent: {}
+[20.912457] (-) TimerEvent: {}
+[21.012925] (-) TimerEvent: {}
+[21.113345] (-) TimerEvent: {}
+[21.213732] (-) TimerEvent: {}
+[21.316746] (-) TimerEvent: {}
+[21.417068] (-) TimerEvent: {}
+[21.517460] (-) TimerEvent: {}
+[21.617895] (-) TimerEvent: {}
+[21.718347] (-) TimerEvent: {}
+[21.818745] (-) TimerEvent: {}
+[21.879509] (micro_ros_agent) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o\x1b[0m\n'}
+[21.918855] (-) TimerEvent: {}
+[22.019259] (-) TimerEvent: {}
+[22.031941] (micro_ros_agent) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o\x1b[0m\n'}
+[22.119379] (-) TimerEvent: {}
+[22.219801] (-) TimerEvent: {}
+[22.320930] (-) TimerEvent: {}
+[22.421351] (-) TimerEvent: {}
+[22.522940] (-) TimerEvent: {}
+[22.623361] (-) TimerEvent: {}
+[22.723890] (-) TimerEvent: {}
+[22.730644] (micro_ros_agent) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o\x1b[0m\n'}
+[22.826425] (-) TimerEvent: {}
+[22.930960] (-) TimerEvent: {}
+[23.031301] (-) TimerEvent: {}
+[23.131630] (-) TimerEvent: {}
+[23.233858] (-) TimerEvent: {}
+[23.239845] (micro_ros_agent) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o\x1b[0m\n'}
+[23.333983] (-) TimerEvent: {}
+[23.434340] (-) TimerEvent: {}
+[23.534695] (-) TimerEvent: {}
+[23.635028] (-) TimerEvent: {}
+[23.736066] (-) TimerEvent: {}
+[23.781647] (micro_ros_agent) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o\x1b[0m\n'}
+[23.836189] (-) TimerEvent: {}
+[23.937922] (-) TimerEvent: {}
+[24.038352] (-) TimerEvent: {}
+[24.138755] (-) TimerEvent: {}
+[24.239173] (-) TimerEvent: {}
+[24.313894] (micro_ros_agent) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o\x1b[0m\n'}
+[24.339294] (-) TimerEvent: {}
+[24.439724] (-) TimerEvent: {}
+[24.540150] (-) TimerEvent: {}
+[24.576008] (micro_ros_agent) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o\x1b[0m\n'}
+[24.640266] (-) TimerEvent: {}
+[24.740706] (-) TimerEvent: {}
+[24.842662] (-) TimerEvent: {}
+[24.943098] (-) TimerEvent: {}
+[25.043518] (-) TimerEvent: {}
+[25.143951] (-) TimerEvent: {}
+[25.244382] (-) TimerEvent: {}
+[25.347979] (-) TimerEvent: {}
+[25.448394] (-) TimerEvent: {}
+[25.548824] (-) TimerEvent: {}
+[25.600270] (micro_ros_agent) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o\x1b[0m\n'}
+[25.648937] (-) TimerEvent: {}
+[25.749475] (-) TimerEvent: {}
+[25.849897] (-) TimerEvent: {}
+[25.950319] (-) TimerEvent: {}
+[26.050750] (-) TimerEvent: {}
+[26.151177] (-) TimerEvent: {}
+[26.253953] (-) TimerEvent: {}
+[26.354387] (-) TimerEvent: {}
+[26.454728] (-) TimerEvent: {}
+[26.555070] (-) TimerEvent: {}
+[26.655427] (-) TimerEvent: {}
+[26.755755] (-) TimerEvent: {}
+[26.856101] (-) TimerEvent: {}
+[26.956649] (-) TimerEvent: {}
+[27.059905] (-) TimerEvent: {}
+[27.160248] (-) TimerEvent: {}
+[27.260591] (-) TimerEvent: {}
+[27.265139] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o\x1b[0m\n'}
+[27.360712] (-) TimerEvent: {}
+[27.461027] (-) TimerEvent: {}
+[27.515510] (micro_ros_agent) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o\x1b[0m\n'}
+[27.561167] (-) TimerEvent: {}
+[27.585221] (micro_ros_agent) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o\x1b[0m\n'}
+[27.662542] (-) TimerEvent: {}
+[27.762996] (-) TimerEvent: {}
+[27.804109] (micro_ros_agent) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o\x1b[0m\n'}
+[27.863116] (-) TimerEvent: {}
+[27.929786] (micro_ros_agent) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o\x1b[0m\n'}
+[27.963227] (-) TimerEvent: {}
+[28.063545] (-) TimerEvent: {}
+[28.165745] (-) TimerEvent: {}
+[28.266165] (-) TimerEvent: {}
+[28.366666] (-) TimerEvent: {}
+[28.470779] (-) TimerEvent: {}
+[28.571245] (-) TimerEvent: {}
+[28.671673] (-) TimerEvent: {}
+[28.772105] (-) TimerEvent: {}
+[28.873915] (-) TimerEvent: {}
+[28.974331] (-) TimerEvent: {}
+[29.077822] (-) TimerEvent: {}
+[29.179179] (-) TimerEvent: {}
+[29.280137] (-) TimerEvent: {}
+[29.384294] (-) TimerEvent: {}
+[29.484665] (-) TimerEvent: {}
+[29.586027] (-) TimerEvent: {}
+[29.686370] (-) TimerEvent: {}
+[29.786711] (-) TimerEvent: {}
+[29.889866] (-) TimerEvent: {}
+[29.990182] (-) TimerEvent: {}
+[30.090524] (-) TimerEvent: {}
+[30.190877] (-) TimerEvent: {}
+[30.291216] (-) TimerEvent: {}
+[30.391578] (-) TimerEvent: {}
+[30.491948] (-) TimerEvent: {}
+[30.592321] (-) TimerEvent: {}
+[30.694767] (-) TimerEvent: {}
+[30.795119] (-) TimerEvent: {}
+[30.895479] (-) TimerEvent: {}
+[30.995888] (-) TimerEvent: {}
+[31.096241] (-) TimerEvent: {}
+[31.196597] (-) TimerEvent: {}
+[31.297144] (-) TimerEvent: {}
+[31.399752] (-) TimerEvent: {}
+[31.500104] (-) TimerEvent: {}
+[31.600461] (-) TimerEvent: {}
+[31.700836] (-) TimerEvent: {}
+[31.801210] (-) TimerEvent: {}
+[31.901629] (-) TimerEvent: {}
+[32.002007] (-) TimerEvent: {}
+[32.104753] (-) TimerEvent: {}
+[32.205118] (-) TimerEvent: {}
+[32.305476] (-) TimerEvent: {}
+[32.399834] (micro_ros_agent) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o\x1b[0m\n'}
+[32.405596] (-) TimerEvent: {}
+[32.505961] (-) TimerEvent: {}
+[32.606334] (-) TimerEvent: {}
+[32.706726] (-) TimerEvent: {}
+[32.730162] (micro_ros_agent) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o\x1b[0m\n'}
+[32.806839] (-) TimerEvent: {}
+[32.851631] (micro_ros_agent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o\x1b[0m\n'}
+[32.906958] (-) TimerEvent: {}
+[33.007330] (-) TimerEvent: {}
+[33.109895] (-) TimerEvent: {}
+[33.210280] (-) TimerEvent: {}
+[33.310667] (-) TimerEvent: {}
+[33.411045] (-) TimerEvent: {}
+[33.511420] (-) TimerEvent: {}
+[33.611807] (-) TimerEvent: {}
+[33.712199] (-) TimerEvent: {}
+[33.814913] (-) TimerEvent: {}
+[33.915414] (-) TimerEvent: {}
+[34.015759] (-) TimerEvent: {}
+[34.116163] (-) TimerEvent: {}
+[34.216544] (-) TimerEvent: {}
+[34.316924] (-) TimerEvent: {}
+[34.417297] (-) TimerEvent: {}
+[34.519913] (-) TimerEvent: {}
+[34.599800] (micro_ros_agent) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o\x1b[0m\n'}
+[34.620030] (-) TimerEvent: {}
+[34.720407] (-) TimerEvent: {}
+[34.820757] (-) TimerEvent: {}
+[34.921125] (-) TimerEvent: {}
+[35.021508] (-) TimerEvent: {}
+[35.122894] (-) TimerEvent: {}
+[35.223275] (-) TimerEvent: {}
+[35.323711] (-) TimerEvent: {}
+[35.426969] (-) TimerEvent: {}
+[35.527439] (-) TimerEvent: {}
+[35.627897] (-) TimerEvent: {}
+[35.728251] (-) TimerEvent: {}
+[35.828638] (-) TimerEvent: {}
+[35.929004] (-) TimerEvent: {}
+[36.029348] (-) TimerEvent: {}
+[36.129713] (-) TimerEvent: {}
+[36.230898] (-) TimerEvent: {}
+[36.331273] (-) TimerEvent: {}
+[36.432754] (-) TimerEvent: {}
+[36.533132] (-) TimerEvent: {}
+[36.633594] (-) TimerEvent: {}
+[36.734072] (-) TimerEvent: {}
+[36.836901] (-) TimerEvent: {}
+[36.937281] (-) TimerEvent: {}
+[37.037641] (-) TimerEvent: {}
+[37.138005] (-) TimerEvent: {}
+[37.238358] (-) TimerEvent: {}
+[37.338718] (-) TimerEvent: {}
+[37.346948] (micro_ros_agent) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o\x1b[0m\n'}
+[37.439748] (-) TimerEvent: {}
+[37.540098] (-) TimerEvent: {}
+[37.640467] (-) TimerEvent: {}
+[37.741870] (-) TimerEvent: {}
+[37.842239] (-) TimerEvent: {}
+[37.942614] (-) TimerEvent: {}
+[38.045752] (-) TimerEvent: {}
+[38.146150] (-) TimerEvent: {}
+[38.246534] (-) TimerEvent: {}
+[38.346925] (-) TimerEvent: {}
+[38.447365] (-) TimerEvent: {}
+[38.547832] (-) TimerEvent: {}
+[38.555677] (micro_ros_agent) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o\x1b[0m\n'}
+[38.647956] (-) TimerEvent: {}
+[38.748414] (-) TimerEvent: {}
+[38.850941] (-) TimerEvent: {}
+[38.947718] (micro_ros_agent) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o\x1b[0m\n'}
+[38.951053] (-) TimerEvent: {}
+[39.051509] (-) TimerEvent: {}
+[39.108025] (micro_ros_agent) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o\x1b[0m\n'}
+[39.151628] (-) TimerEvent: {}
+[39.253956] (-) TimerEvent: {}
+[39.354421] (-) TimerEvent: {}
+[39.454892] (-) TimerEvent: {}
+[39.555377] (-) TimerEvent: {}
+[39.655855] (-) TimerEvent: {}
+[39.758741] (-) TimerEvent: {}
+[39.859211] (-) TimerEvent: {}
+[39.959677] (-) TimerEvent: {}
+[40.060139] (-) TimerEvent: {}
+[40.161939] (-) TimerEvent: {}
+[40.262295] (-) TimerEvent: {}
+[40.362664] (-) TimerEvent: {}
+[40.463088] (-) TimerEvent: {}
+[40.564748] (-) TimerEvent: {}
+[40.665169] (-) TimerEvent: {}
+[40.765544] (-) TimerEvent: {}
+[40.865928] (-) TimerEvent: {}
+[40.968932] (-) TimerEvent: {}
+[41.069299] (-) TimerEvent: {}
+[41.169676] (-) TimerEvent: {}
+[41.270045] (-) TimerEvent: {}
+[41.370417] (-) TimerEvent: {}
+[41.470762] (-) TimerEvent: {}
+[41.571143] (-) TimerEvent: {}
+[41.671514] (-) TimerEvent: {}
+[41.773248] (-) TimerEvent: {}
+[41.873685] (-) TimerEvent: {}
+[41.974153] (-) TimerEvent: {}
+[42.075945] (-) TimerEvent: {}
+[42.176418] (-) TimerEvent: {}
+[42.263170] (micro_ros_agent) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o\x1b[0m\n'}
+[42.279296] (-) TimerEvent: {}
+[42.379724] (-) TimerEvent: {}
+[42.480183] (-) TimerEvent: {}
+[42.580548] (-) TimerEvent: {}
+[42.680923] (-) TimerEvent: {}
+[42.781435] (-) TimerEvent: {}
+[42.881799] (-) TimerEvent: {}
+[42.983635] (-) TimerEvent: {}
+[43.084862] (-) TimerEvent: {}
+[43.185300] (-) TimerEvent: {}
+[43.278754] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o\x1b[0m\n'}
+[43.285420] (-) TimerEvent: {}
+[43.385436] (micro_ros_agent) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o\x1b[0m\n'}
+[43.385681] (-) TimerEvent: {}
+[43.485937] (-) TimerEvent: {}
+[43.586293] (-) TimerEvent: {}
+[43.686645] (-) TimerEvent: {}
+[43.735841] (micro_ros_agent) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o\x1b[0m\n'}
+[43.786755] (-) TimerEvent: {}
+[43.889756] (-) TimerEvent: {}
+[43.990137] (-) TimerEvent: {}
+[44.090511] (-) TimerEvent: {}
+[44.190875] (-) TimerEvent: {}
+[44.209813] (micro_ros_agent) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o\x1b[0m\n'}
+[44.290989] (-) TimerEvent: {}
+[44.391342] (-) TimerEvent: {}
+[44.491721] (-) TimerEvent: {}
+[44.592105] (-) TimerEvent: {}
+[44.692481] (-) TimerEvent: {}
+[44.792879] (-) TimerEvent: {}
+[44.893252] (-) TimerEvent: {}
+[44.995917] (-) TimerEvent: {}
+[45.096306] (-) TimerEvent: {}
+[45.196704] (-) TimerEvent: {}
+[45.297094] (-) TimerEvent: {}
+[45.331349] (micro_ros_agent) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o\x1b[0m\n'}
+[45.397212] (-) TimerEvent: {}
+[45.497587] (-) TimerEvent: {}
+[45.597984] (-) TimerEvent: {}
+[45.698402] (-) TimerEvent: {}
+[45.800017] (-) TimerEvent: {}
+[45.900399] (-) TimerEvent: {}
+[46.000754] (-) TimerEvent: {}
+[46.102909] (-) TimerEvent: {}
+[46.203294] (-) TimerEvent: {}
+[46.303685] (-) TimerEvent: {}
+[46.404123] (-) TimerEvent: {}
+[46.504507] (-) TimerEvent: {}
+[46.605902] (-) TimerEvent: {}
+[46.706285] (-) TimerEvent: {}
+[46.806665] (-) TimerEvent: {}
+[46.836127] (micro_ros_agent) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o\x1b[0m\n'}
+[46.906751] (-) TimerEvent: {}
+[46.946449] (micro_ros_agent) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o\x1b[0m\n'}
+[47.006868] (-) TimerEvent: {}
+[47.107238] (-) TimerEvent: {}
+[47.207617] (-) TimerEvent: {}
+[47.309927] (-) TimerEvent: {}
+[47.410321] (-) TimerEvent: {}
+[47.510725] (-) TimerEvent: {}
+[47.611105] (-) TimerEvent: {}
+[47.711490] (-) TimerEvent: {}
+[47.811885] (-) TimerEvent: {}
+[47.913920] (-) TimerEvent: {}
+[48.014282] (-) TimerEvent: {}
+[48.114656] (-) TimerEvent: {}
+[48.215057] (-) TimerEvent: {}
+[48.315423] (-) TimerEvent: {}
+[48.417348] (-) TimerEvent: {}
+[48.517812] (-) TimerEvent: {}
+[48.618296] (-) TimerEvent: {}
+[48.718757] (-) TimerEvent: {}
+[48.821891] (-) TimerEvent: {}
+[48.922362] (-) TimerEvent: {}
+[49.022841] (-) TimerEvent: {}
+[49.123319] (-) TimerEvent: {}
+[49.223763] (-) TimerEvent: {}
+[49.324226] (-) TimerEvent: {}
+[49.424700] (-) TimerEvent: {}
+[49.525066] (-) TimerEvent: {}
+[49.627764] (-) TimerEvent: {}
+[49.728143] (-) TimerEvent: {}
+[49.828525] (-) TimerEvent: {}
+[49.928909] (-) TimerEvent: {}
+[50.029295] (-) TimerEvent: {}
+[50.129784] (-) TimerEvent: {}
+[50.230277] (-) TimerEvent: {}
+[50.331752] (-) TimerEvent: {}
+[50.432190] (-) TimerEvent: {}
+[50.532644] (-) TimerEvent: {}
+[50.633109] (-) TimerEvent: {}
+[50.735992] (-) TimerEvent: {}
+[50.836464] (-) TimerEvent: {}
+[50.936924] (-) TimerEvent: {}
+[51.037391] (-) TimerEvent: {}
+[51.137851] (-) TimerEvent: {}
+[51.238299] (-) TimerEvent: {}
+[51.338754] (-) TimerEvent: {}
+[51.439866] (-) TimerEvent: {}
+[51.540217] (-) TimerEvent: {}
+[51.640567] (-) TimerEvent: {}
+[51.740909] (-) TimerEvent: {}
+[51.842911] (-) TimerEvent: {}
+[51.943250] (-) TimerEvent: {}
+[52.043595] (-) TimerEvent: {}
+[52.143945] (-) TimerEvent: {}
+[52.244285] (-) TimerEvent: {}
+[52.344619] (-) TimerEvent: {}
+[52.444979] (-) TimerEvent: {}
+[52.545313] (-) TimerEvent: {}
+[52.645660] (-) TimerEvent: {}
+[52.746003] (-) TimerEvent: {}
+[52.846336] (-) TimerEvent: {}
+[52.946661] (-) TimerEvent: {}
+[53.046986] (-) TimerEvent: {}
+[53.147297] (-) TimerEvent: {}
+[53.247611] (-) TimerEvent: {}
+[53.347937] (-) TimerEvent: {}
+[53.448245] (-) TimerEvent: {}
+[53.548548] (-) TimerEvent: {}
+[53.648910] (-) TimerEvent: {}
+[53.749274] (-) TimerEvent: {}
+[53.849610] (-) TimerEvent: {}
+[53.949873] (-) TimerEvent: {}
+[54.050191] (-) TimerEvent: {}
+[54.150526] (-) TimerEvent: {}
+[54.250801] (-) TimerEvent: {}
+[54.351113] (-) TimerEvent: {}
+[54.451433] (-) TimerEvent: {}
+[54.551753] (-) TimerEvent: {}
+[54.608779] (micro_ros_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libmicroxrcedds_agent.so\x1b[0m\n'}
+[54.651828] (-) TimerEvent: {}
+[54.752137] (-) TimerEvent: {}
+[54.852602] (-) TimerEvent: {}
+[54.884024] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_agent\n'}
+[54.902185] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'uagent'\x1b[0m\n"}
+[54.919888] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'uagent'\x1b[0m\n"}
+[54.942357] (micro_ros_agent) StdoutLine: {'line': b'Built target uagent\n'}
+[54.952729] (-) TimerEvent: {}
+[54.960273] (micro_ros_agent) StdoutLine: {'line': b"[ 43%] \x1b[34m\x1b[1mPerforming install step for 'xrceagent'\x1b[0m\n"}
+[54.992522] (micro_ros_agent) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target microxrcedds_agent\x1b[0m\n'}
+[55.024713] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_agent\n'}
+[55.037339] (micro_ros_agent) StdoutLine: {'line': b'\x1b[36mInstall the project...\x1b[0m\n'}
+[55.043518] (micro_ros_agent) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[55.043688] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2\n'}
+[55.045190] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4\n'}
+[55.045364] (micro_ros_agent) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/micro_ROS/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2" to ""\n'}
+[55.045425] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/lib/libmicroxrcedds_agent.so\n'}
+[55.045477] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent\n'}
+[55.045554] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/requester\n'}
+[55.045613] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp\n'}
+[55.045678] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/processor\n'}
+[55.045823] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp\n'}
+[55.045884] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/p2p\n'}
+[55.045943] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp\n'}
+[55.045998] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp\n'}
+[55.046048] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/scheduler\n'}
+[55.046105] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp\n'}
+[55.046158] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp\n'}
+[55.046209] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/subscriber\n'}
+[55.046263] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp\n'}
+[55.046315] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/visibility.hpp\n'}
+[55.046370] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/participant\n'}
+[55.046428] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp\n'}
+[55.046481] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/reader\n'}
+[55.046538] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp\n'}
+[55.046592] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/datawriter\n'}
+[55.046647] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp\n'}
+[55.046711] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/message\n'}
+[55.046772] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp\n'}
+[55.046829] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp\n'}
+[55.046883] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp\n'}
+[55.046939] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/object\n'}
+[55.047104] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp\n'}
+[55.047143] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware\n'}
+[55.047199] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/fastdds\n'}
+[55.047252] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp\n'}
+[55.047309] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp\n'}
+[55.047364] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/utils\n'}
+[55.047421] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp\n'}
+[55.047473] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/fast\n'}
+[55.047529] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp\n'}
+[55.047588] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp\n'}
+[55.047650] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp\n'}
+[55.047715] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/ced\n'}
+[55.047774] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp\n'}
+[55.047828] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp\n'}
+[55.047900] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils\n'}
+[55.047954] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp\n'}
+[55.048009] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp\n'}
+[55.048063] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp\n'}
+[55.048117] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp\n'}
+[55.048177] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp\n'}
+[55.048233] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp\n'}
+[55.048309] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp\n'}
+[55.048366] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp\n'}
+[55.048422] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp\n'}
+[55.048478] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport\n'}
+[55.048531] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/serial\n'}
+[55.048585] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp\n'}
+[55.048638] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp\n'}
+[55.048787] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h\n'}
+[55.048851] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp\n'}
+[55.048910] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp\n'}
+[55.048965] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp\n'}
+[55.049021] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp\n'}
+[55.049079] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/discovery\n'}
+[55.049143] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp\n'}
+[55.049196] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp\n'}
+[55.049252] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp\n'}
+[55.049309] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp\n'}
+[55.049367] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/p2p\n'}
+[55.049423] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp\n'}
+[55.049478] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp\n'}
+[55.049533] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/can\n'}
+[55.049587] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp\n'}
+[55.049642] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp\n'}
+[55.049705] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/udp\n'}
+[55.049763] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp\n'}
+[55.049818] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp\n'}
+[55.049872] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp\n'}
+[55.049927] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp\n'}
+[55.049982] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/custom\n'}
+[55.050039] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp\n'}
+[55.050091] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/tcp\n'}
+[55.050146] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp\n'}
+[55.050197] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp\n'}
+[55.050251] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp\n'}
+[55.050308] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp\n'}
+[55.050371] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp\n'}
+[55.050425] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp\n'}
+[55.050479] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/stream_framing\n'}
+[55.050537] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp\n'}
+[55.050593] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/endpoint\n'}
+[55.050648] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp\n'}
+[55.050711] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp\n'}
+[55.050768] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp\n'}
+[55.050823] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp\n'}
+[55.050886] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp\n'}
+[55.050945] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp\n'}
+[55.051000] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/util\n'}
+[55.051057] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp\n'}
+[55.051110] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp\n'}
+[55.051167] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client\n'}
+[55.051220] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp\n'}
+[55.051271] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client/session\n'}
+[55.051324] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client/session/stream\n'}
+[55.051379] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp\n'}
+[55.051432] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp\n'}
+[55.051493] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp\n'}
+[55.051555] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp\n'}
+[55.051612] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/topic\n'}
+[55.051668] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp\n'}
+[55.051732] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp\n'}
+[55.051787] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/types\n'}
+[55.051841] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp\n'}
+[55.051894] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp\n'}
+[55.051949] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp\n'}
+[55.052006] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp\n'}
+[55.052067] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp\n'}
+[55.052316] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/Root.hpp\n'}
+[55.052372] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/publisher\n'}
+[55.052430] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp\n'}
+[55.052485] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/replier\n'}
+[55.052532] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp\n'}
+[55.052587] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/datareader\n'}
+[55.052641] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp\n'}
+[55.052703] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/Agent.hpp\n'}
+[55.052741] (-) TimerEvent: {}
+[55.052846] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/logger\n'}
+[55.052905] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp\n'}
+[55.052968] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake\n'}
+[55.053026] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake\n'}
+[55.053096] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/include/uxr/agent/config.hpp\n'}
+[55.053165] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/microxrcedds_agent/LICENSE\n'}
+[55.053237] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake\n'}
+[55.053289] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake\n'}
+[55.065915] (micro_ros_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mCompleted 'xrceagent'\x1b[0m\n"}
+[55.088861] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] Built target xrceagent\n'}
+[55.103005] (micro_ros_agent) StdoutLine: {'line': b"[ 56%] \x1b[34m\x1b[1mCreating directories for 'micro_ros_agent'\x1b[0m\n"}
+[55.150882] (micro_ros_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mNo download step for 'micro_ros_agent'\x1b[0m\n"}
+[55.152832] (-) TimerEvent: {}
+[55.167702] (micro_ros_agent) StdoutLine: {'line': b"[ 68%] \x1b[34m\x1b[1mNo update step for 'micro_ros_agent'\x1b[0m\n"}
+[55.184458] (micro_ros_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mNo patch step for 'micro_ros_agent'\x1b[0m\n"}
+[55.201312] (micro_ros_agent) StdoutLine: {'line': b"[ 81%] \x1b[34m\x1b[1mPerforming configure step for 'micro_ros_agent'\x1b[0m\n"}
+[55.207427] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/ubuntu/micro_ROS/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake\n'}
+[55.211487] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[55.252922] (-) TimerEvent: {}
+[55.323574] (micro_ros_agent) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[55.353018] (-) TimerEvent: {}
+[55.369614] (micro_ros_agent) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[55.438970] (micro_ros_agent) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[55.441734] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for C++ include pthread.h\n'}
+[55.453126] (-) TimerEvent: {}
+[55.499817] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for C++ include pthread.h - found\n'}
+[55.499967] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[55.553224] (-) TimerEvent: {}
+[55.558591] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[55.559322] (micro_ros_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[55.563026] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_cmake: 3.1.8 (/opt/ros/humble/share/rosidl_cmake/cmake)\n'}
+[55.564260] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[55.578914] (micro_ros_agent) StdoutLine: {'line': b'-- Found fastrtps_cmake_module: 2.2.4 (/opt/ros/humble/share/fastrtps_cmake_module/cmake)\n'}
+[55.580327] (micro_ros_agent) StdoutLine: {'line': b'-- Found rmw_dds_common: 1.6.0 (/opt/ros/humble/share/rmw_dds_common/cmake)\n'}
+[55.602194] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[55.608961] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[55.614649] (micro_ros_agent) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[55.623554] (micro_ros_agent) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[55.635512] (micro_ros_agent) StdoutLine: {'line': b'-- Found rmw_fastrtps_shared_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_shared_cpp/cmake)\n'}
+[55.653325] (-) TimerEvent: {}
+[55.671333] (micro_ros_agent) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[55.672604] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[55.674598] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.13 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[55.675125] (micro_ros_agent) StdoutLine: {'line': b'-- Found micro_ros_msgs: 3.0.1 (/home/ubuntu/micro_ROS/install/micro_ros_msgs/share/micro_ros_msgs/cmake)\n'}
+[55.730872] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[55.735930] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[55.737793] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/micro_ROS/build/micro_ros_agent\n'}
+[55.752846] (micro_ros_agent) StdoutLine: {'line': b"[ 87%] \x1b[34m\x1b[1mPerforming build step for 'micro_ros_agent'\x1b[0m\n"}
+[55.753387] (-) TimerEvent: {}
+[55.784497] (micro_ros_agent) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o\x1b[0m\n'}
+[55.784720] (micro_ros_agent) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o\x1b[0m\n'}
+[55.785885] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o\x1b[0m\n'}
+[55.786030] (micro_ros_agent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o\x1b[0m\n'}
+[55.855744] (-) TimerEvent: {}
+[55.956657] (-) TimerEvent: {}
+[56.056984] (-) TimerEvent: {}
+[56.157319] (-) TimerEvent: {}
+[56.257668] (-) TimerEvent: {}
+[56.358031] (-) TimerEvent: {}
+[56.458383] (-) TimerEvent: {}
+[56.558749] (-) TimerEvent: {}
+[56.660747] (-) TimerEvent: {}
+[56.761088] (-) TimerEvent: {}
+[56.861443] (-) TimerEvent: {}
+[56.961758] (-) TimerEvent: {}
+[57.065019] (-) TimerEvent: {}
+[57.165340] (-) TimerEvent: {}
+[57.268746] (-) TimerEvent: {}
+[57.369095] (-) TimerEvent: {}
+[57.469440] (-) TimerEvent: {}
+[57.569763] (-) TimerEvent: {}
+[57.670119] (-) TimerEvent: {}
+[57.770472] (-) TimerEvent: {}
+[57.870803] (-) TimerEvent: {}
+[57.971136] (-) TimerEvent: {}
+[58.071483] (-) TimerEvent: {}
+[58.171818] (-) TimerEvent: {}
+[58.274811] (-) TimerEvent: {}
+[58.324503] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o\x1b[0m\n'}
+[58.374926] (-) TimerEvent: {}
+[58.475287] (-) TimerEvent: {}
+[58.575646] (-) TimerEvent: {}
+[58.676129] (-) TimerEvent: {}
+[58.776498] (-) TimerEvent: {}
+[58.876842] (-) TimerEvent: {}
+[58.977183] (-) TimerEvent: {}
+[59.077535] (-) TimerEvent: {}
+[59.178749] (-) TimerEvent: {}
+[59.279074] (-) TimerEvent: {}
+[59.379382] (-) TimerEvent: {}
+[59.481753] (-) TimerEvent: {}
+[59.582073] (-) TimerEvent: {}
+[59.682396] (-) TimerEvent: {}
+[59.782731] (-) TimerEvent: {}
+[59.883063] (-) TimerEvent: {}
+[59.983394] (-) TimerEvent: {}
+[60.083746] (-) TimerEvent: {}
+[60.184079] (-) TimerEvent: {}
+[60.284394] (-) TimerEvent: {}
+[60.287997] (micro_ros_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable micro_ros_agent\x1b[0m\n'}
+[60.384622] (-) TimerEvent: {}
+[60.485134] (-) TimerEvent: {}
+[60.585519] (-) TimerEvent: {}
+[60.608637] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target micro_ros_agent\n'}
+[60.626943] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'micro_ros_agent'\x1b[0m\n"}
+[60.644186] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'micro_ros_agent'\x1b[0m\n"}
+[60.666939] (micro_ros_agent) StdoutLine: {'line': b'Built target micro_ros_agent\n'}
+[60.674663] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[60.675167] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'install'}
+[60.675330] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/micro_ROS/build/micro_ros_agent'], 'cwd': '/home/ubuntu/micro_ROS/build/micro_ros_agent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ubuntu'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs/lib:/home/ubuntu/campus_bot/install/campus_bot_sim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1567'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ubuntu/quadruped_ws/install:/home/ubuntu/quadruped_robot/install:/home/ubuntu/campus_bot/install:/home/ubuntu/basic_arm_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jammy:@/tmp/.ICE-unix/1528,unix/jammy:/tmp/.ICE-unix/1528'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3db96f3c_c8d6_4bd6_8737_f5c55bab65f4'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SOYJM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.180'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/micro_ROS/build/micro_ros_agent'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/ubuntu/quadruped_ws/build/ros_file_description:/home/ubuntu/quadruped_ws/install/ros_file_description/lib/python3.10/site-packages:/home/ubuntu/quadruped_ws/install/quadruped_gait/lib/python3.10/site-packages:/home/ubuntu/quadruped_robot/install/quadruped_controller/lib/python3.10/site-packages:/home/ubuntu/campus_bot/install/campus_bot_sim/local/lib/python3.10/dist-packages:/home/ubuntu/basic_arm_ws/install/robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/micro_ROS/install/micro_ros_msgs:/home/ubuntu/campus_bot/install/campus_bot_sim:/home/ubuntu/quadruped_ws/install/ros_file_description:/home/ubuntu/quadruped_ws/install/quadruped_gait:/home/ubuntu/quadruped_robot/install/quadruped_controller:/home/ubuntu/basic_arm_ws/install/robot_controller:/opt/ros/humble')]), 'shell': False}
+[60.681384] (micro_ros_agent) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[60.681710] (micro_ros_agent) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[60.681879] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent\n'}
+[60.685632] (-) TimerEvent: {}
+[60.688486] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent\n'}
+[60.695000] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh\n'}
+[60.701421] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv\n'}
+[60.707759] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh\n'}
+[60.714192] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv\n'}
+[60.721145] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash\n'}
+[60.727454] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh\n'}
+[60.733742] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh\n'}
+[60.740018] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv\n'}
+[60.746479] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/package.dsv\n'}
+[60.752809] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent\n'}
+[60.759306] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[60.765583] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake\n'}
+[60.771811] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake\n'}
+[60.778221] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/package.xml\n'}
+[60.784685] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent\n'}
+[60.785708] (-) TimerEvent: {}
+[60.791105] (micro_ros_agent) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/micro_ROS/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py\n'}
+[60.799071] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[60.809455] (micro_ros_agent) JobEnded: {'identifier': 'micro_ros_agent', 'rc': 0}
+[60.809880] (-) EventReactorShutdown: {}
